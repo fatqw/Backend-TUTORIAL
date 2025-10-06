@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+   
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Welcome Back</h1>
+            <p>Please login to your account</p>
+        </div>
+        
+        <div class="content">
+            <!-- This would be replaced with EJS conditionals in a real implementation -->
+            <div class="message success" style="display: none;">
+                Login successful! Redirecting...
+            </div>
+            
+            <div class="message error" style="display: none;">
+                Invalid credentials. Please try again.
+            </div>
+            
+            <form  method="post" action="/login" id="loginForm">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                
+                <button type="submit" class="btn">Login</button>
+            </form>
+            
+            <div class="footer">
+                <p>Don't have an account? <a href="#">Sign up</a></p>
+                <p><a href="#">Forgot your password?</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Simulate a successful login for demonstration
+            const successMessage = document.querySelector('.message.success');
+            successMessage.style.display = 'block';
+            
+            // Hide form after submission
+            document.getElementById('loginForm').style.display = 'none';
+            
+            // Simulate redirect
+            setTimeout(function() {
+                alert('Redirecting to dashboard...');
+            }, 2000);
+        });
+    </script> -->
+</body>
+</html>
